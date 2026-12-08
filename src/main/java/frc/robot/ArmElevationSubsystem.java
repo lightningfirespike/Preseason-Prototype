@@ -18,7 +18,7 @@ public class ArmElevationSubsystem extends SubsystemBase
 //declare motor types
     public ArmElevationSubsystem()
     {
-    Linactuatormotor = new SparkMax(kLiftID, MotorType.kBrushed);
+    Linactuatormotor = new SparkMax(kLiftID, MotorType.kBrushless);
     }
 
 
